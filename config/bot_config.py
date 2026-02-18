@@ -1,1 +1,1 @@
-TOKEN = "8205982905:AAHms0-9u2E_2VnlZohmnX3hlsXsVx2gK-E"
+TOKEN = "Your token here"
