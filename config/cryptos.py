@@ -1,0 +1,5 @@
+cryptos = [
+    "BTC",
+    "ETH",
+    "USDT"
+]

@@ -7,7 +7,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
 from config.bot_config import TOKEN
-from commands import router
+from handlers import router
 
 
 async def main() -> None:
